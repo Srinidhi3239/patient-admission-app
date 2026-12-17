@@ -3,8 +3,8 @@
 A full-stack inpatient admission, ward allocation, and discharge management web application built with **React.js** and **Python FastAPI**.
 
 ## Live Links
-* **Live Application (Frontend):** _Update with Vercel URL after deployment_
-* **Live API Documentation (Swagger UI):** _Update with Render URL + `/docs` after deployment_
+* **Live Application (Frontend):** https://patient-admission-app-tau.vercel.app
+* **Live API Documentation (Swagger UI):** https://patient-admission-app-peof.onrender.com/docs
 * **GitHub Repository:** `https://github.com/Srinidhi3239/patient-admission-app`
 
 ## Tech Stack
